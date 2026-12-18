@@ -1,5 +1,5 @@
 body {
-  background: rgb(235, 198, 212);
+  background: url(floralwallpaper.png);
   min-height: 100vh;
   margin: 0;
 }
@@ -296,7 +296,7 @@ body {
   font-weight: 700;
   font-size: 35px;
   font-family: "Cormorant", serif;
-  color: rgb(95, 17, 88);
+  color: rgb(153, 28, 118);
   margin-bottom: 7px;
   margin-top: auto;
 }
@@ -304,7 +304,7 @@ body {
 .heading__title p {
   margin: 0;
   font-size: 23px;
-  color: rgb(123, 122, 122);
+  color: rgb(231, 222, 222);
   font-family: "Montserrat", sans-serif;
   letter-spacing: -1.3px;
 }
