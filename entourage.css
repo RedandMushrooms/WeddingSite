@@ -3,7 +3,6 @@
   max-width: 100%;
   margin: 0;
   padding-bottom: 150px;
-  background: url(floralwallpaper.png);
 }
 
 /* Header content */
@@ -315,6 +314,7 @@
   translate: -50% 0;
   transition: clip-path 1s ease;
   box-shadow: 0 0 10px rgba(85, 20, 115, 0.8);
+  border-radius: 1em;
 }
 
 .card.displayCard {
