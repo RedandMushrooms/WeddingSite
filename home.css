@@ -2395,3 +2395,64 @@ body {
     margin: 30px auto;
   }
 }
+/* CLOSE BUTTON - HIDDEN OUTSIDE FULLSCREEN */
+.announcement-close {
+  display: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* CLOSE BUTTON - FULLSCREEN */
+.wedding-announcement:fullscreen .announcement-close {
+  display: flex;
+
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  z-index: 10001;
+
+  width: 44px;
+  height: 44px;
+
+  justify-content: center;
+  align-items: center;
+
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+
+  color: white;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+/* REMOVE HOVER BACKGROUND */
+.announcement-close:hover,
+.announcement-close:focus,
+.announcement-close:active {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  color: white;
+}
+
+/* MOBILE CLOSE BUTTON */
+@media screen and (max-width: 480px) {
+  .wedding-announcement:fullscreen .announcement-close {
+    top: 12px;
+    right: 12px;
+
+    width: 38px;
+    height: 38px;
+
+    font-size: 27px;
+  }
+}
